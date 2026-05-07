@@ -5,7 +5,7 @@ Email Me 👉 ✉️ **vishshivam16@gmail.com** For Collaboration/Project or Any
 
 - 🔭 **I’m currently working on:** Ai Smart Attendaced Portal Using Group Photo
 - 🌱 **I’m currently learning:** DSA with JAVA
-- 👯 **I’m looking to collaborate on:** ...............
+- 👯 **I’m looking to collaborate on: SmartVision Attendance Portal
 - 🤔 **I’m looking for help with:** Ai Smart Attendaced Portal Using Group Photo
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** vishshivam16@gmail.com
